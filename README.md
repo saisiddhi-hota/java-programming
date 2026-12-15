@@ -1,5 +1,7 @@
 # Java Programming
 
+## Lab 1: Basics, Control Statements & Strings
+
 ### Hello World & Basic Output
 * **Hello World (`Demo.java`):** Prints `"Hello World"` to test writing, compiling, and running a basic Java program.
 * **Student Details (`StudentDetails.java`):** Takes name, roll number, section, and branch from the user and prints each on a separate line.
@@ -12,10 +14,7 @@
 ### Strings & User Input
 * **Name Reorder (`FullName.java`):** Takes first name and second name from the user and prints them in one line as second name followed by first name.
 
-## How to Compile and Run
-```bash
-javac StudentDetails.java
-java StudentDetails
+---
 
 ## Lab 2: Arrays, Command-Line Arguments, `Scanner` & `static`
 
@@ -27,3 +26,16 @@ java StudentDetails
 | `ObjectCount.java` | Count the number of objects created out of a class using `static` | Class constructor increments `static int count` | Displays total objects created |
 | `ElementOccurrence.java` | Find the number of occurrences of each element in a list | Count and list of numbers via `Scanner` | Prints `Occurrence of <element>=<count>` |
 | `DiagonalSum.java` | Find the sum of left and right diagonal elements of a 3×3 matrix | 3×3 matrix elements via `Scanner` | Displays `Left=<sum>` and `Right=<sum>` |
+
+---
+
+## How to Compile and Run
+
+```bash
+# Standard / Scanner programs
+javac StudentDetails.java
+java StudentDetails
+
+# Command-line argument programs
+javac LargestofThree.java
+java LargestofThree 12 45 27
