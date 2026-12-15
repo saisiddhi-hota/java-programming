@@ -16,3 +16,14 @@
 ```bash
 javac StudentDetails.java
 java StudentDetails
+
+## Lab 2: Arrays, Command-Line Arguments, `Scanner` & `static`
+
+| File | Aim | Input / Execution | Output |
+| :--- | :--- | :--- | :--- |
+| `LargestofThree.java` | Find the largest among 3 numbers at the command prompt | Command-line arguments (`java LargestofThree 12 45 27`) | Displays the largest number |
+| `EvenOddCount.java` | Accept 10 numbers from the command line and count even and odd numbers | 10 command-line numbers (`java EvenOddCount 1 2 ... 10`) | Displays total even and odd numbers |
+| `SortArray.java` | Sort a user-entered list of numbers of any size in ascending order | Array size and elements via `Scanner` | Displays numbers in ascending order |
+| `ObjectCount.java` | Count the number of objects created out of a class using `static` | Class constructor increments `static int count` | Displays total objects created |
+| `ElementOccurrence.java` | Find the number of occurrences of each element in a list | Count and list of numbers via `Scanner` | Prints `Occurrence of <element>=<count>` |
+| `DiagonalSum.java` | Find the sum of left and right diagonal elements of a 3×3 matrix | 3×3 matrix elements via `Scanner` | Displays `Left=<sum>` and `Right=<sum>` |
